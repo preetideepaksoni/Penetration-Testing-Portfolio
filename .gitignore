@@ -1,0 +1,31 @@
+# ─── Python ─────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ─── OS ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── IDE ────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ─── Secrets — NEVER commit these ───────────────────
+.env
+.env.*
+*.pem
+*.key
+credentials.txt
+secrets.yaml
+
+# ─── Working files / drafts ─────────────────────────
+*.tmp
+*.bak
+*.draft
+~$*
